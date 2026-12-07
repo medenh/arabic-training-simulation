@@ -1,0 +1,30 @@
+Arabic training pilot — scope to agree before a quote
+
+Purpose: one short workplace decision scenario based on the buyer's approved material.
+
+Buyer inputs:
+- Intended audience, one observable task and current source version.
+- Permission to use the source material for the project.
+- Approved policy, correct answers, authority boundaries and terminology.
+- Arabic register/dialect, branding and delivery environment.
+- Named reviewer for subject accuracy; private transfer/data-processing requirements.
+
+Potential deliverables:
+- Decision map and draft for approval.
+- One standalone HTML activity with branching consequences and feedback.
+- Knowledge checks and an explicitly local practice record.
+- Editable source, executed check results and apply/handoff notes.
+
+Acceptance check:
+- Every decision and feedback statement maps to the approved source policy.
+- All agreed branches reach a defined outcome; correction paths behave as specified.
+- Required questions cannot be skipped through the normal interface.
+- First-choice scores do not silently improve when the learner corrects a mistake.
+- Review on agreed desktop/mobile widths and keyboard interaction.
+- Report actual checks, unknowns and client approval status.
+
+Standalone demonstration does not verify learning effectiveness. Do not issue competency certificates, claim standards compliance or imply production/LMS tracking without independent scope and evidence.
+
+Pricing: to be quoted after scope and source review. Time spent building this synthetic sample does not establish a price or turnaround for a real client's subject matter and revisions.
+
+Not included by default: a course library, new training platform, SCORM/xAPI/LMS integration, employee accounts/data, hosting, regulated-subject approval, recurring support or a guarantee of learning outcomes.

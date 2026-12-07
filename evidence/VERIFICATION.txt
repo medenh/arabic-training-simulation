@@ -1,0 +1,19 @@
+Review build 1.0.0 — 7 December 2026, Riyadh
+
+AUTOMATED CHECKS
+Eight Node state-machine tests passed (see node-tests.txt). Covers supported decisions, original scores, every decision option, forced recovery, invalid actions, incomplete quiz prevention and honest wrong-answer scores. The model did not change after that run.
+
+EXECUTED BROWSER CHECKS
+Desktop Arabic UI visually inspected at 1280 × 900. Mobile introduction and decision screens visually inspected at 390 × 844; document width matched the 390px viewport. English buyer brief inspected, with document width 390px at the mobile check.
+An incorrect first decision followed by an unsupported delivery-status claim required recovery. An incorrect recovery stayed on that branch; explicit correction allowed progress. The resulting score stayed 2/4, with 3/3 correct knowledge-check answers.
+Submitting the unanswered quiz kept the quiz open and focused its first required radio group.
+Keyboard Enter activated a decision, and rendered stages moved focus to main.
+Restart returned to the introduction. A second, all-correct browser path produced 4/4 and 3/3. Its expandable JSON record matched those scores and contained fixed decision IDs, no name or employee ID.
+The original browser download test stalled in the browser tool, so it is not claimed as successful. The download control was removed and replaced by a native expandable JSON record, which was opened and inspected successfully in the final build.
+Publication build includes source and inquiry links to medenh/arabic-training-simulation.
+
+LIMITS
+Not a full accessibility audit, screen-reader trial, real mobile-device test, cross-browser matrix, LMS integration test, instructional-design validation or learner study. Fictional policy; no client acceptance, paid order or measured workplace improvement. Arabic dialogue is conversational, with Egyptian phrasing; register must be adapted to the intended buyer audience.
+
+PUBLICATION
+Published source is intended for GitHub Pages from /docs on main. Live delivery is verified separately after deployment. No client project, paid pilot or buyer acceptance is implied by publication.

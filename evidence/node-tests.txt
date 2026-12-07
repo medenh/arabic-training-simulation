@@ -1,0 +1,16 @@
+✔ complete best path yields four supported decisions and three quiz answers (1.165833ms)
+✔ premature completion and reporting are blocked (0.183125ms)
+✔ a repeated answer cannot award extra credit or replace the first decision (0.090042ms)
+✔ an unsupported promise forces a correction, without changing the original score (0.1195ms)
+✔ every decision choice reaches the quiz through its actual recovery path (0.159542ms)
+✔ quiz omissions and invalid answers do not allow completion (0.098583ms)
+✔ wrong scenario choices and wrong quiz answers are reported honestly (0.083667ms)
+✔ invalid actions do not mutate the current decision (0.091875ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 71.473083
